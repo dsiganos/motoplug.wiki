@@ -1,4 +1,4 @@
-[[/images/voltage_divider_equation.jpg]
+file:///home/chris/motoplug.wiki/images/voltage_divider_equation.jpg
 
 
 Diagram with tables of components and a equation of it. Checked it on
