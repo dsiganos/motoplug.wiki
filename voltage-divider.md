@@ -1,1 +1,1 @@
-[[/images/voltage_divider_equation.jpg|ALT TEXT]]
+[[/images/voltage_divider_equation.jpg]]
